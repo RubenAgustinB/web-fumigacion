@@ -68,7 +68,7 @@ export default function BudgetChat() {
   function sendWhatsApp() {
 
     // Reemplazar por el número real de la empresa.
-    const phone = "1121889981";
+    const phone = "1168311708";
 
     if (!phone) {
       alert("Todavía no se configuró el número de WhatsApp.");
