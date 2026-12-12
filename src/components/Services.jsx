@@ -32,11 +32,6 @@ export default function Services() {
     },
     {
       icon: Bug,
-      title: "Mosquitos",
-      description: "Control de mosquitos en espacios interiores y exteriores."
-    },
-    {
-      icon: Bug,
       title: "Pulgas y garrapatas",
       description: "Tratamientos para ambientes afectados por pulgas y garrapatas."
     },
