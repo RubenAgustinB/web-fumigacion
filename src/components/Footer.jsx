@@ -51,13 +51,13 @@ export default function Footer() {
             Rafael Calzada, Buenos Aires
           </p>
 
-          <a href="tel:+5491121889981">
+          <a href="tel:+5491168311708">
             <Phone size={18} />
-            11 2188-9981
+            11 6831-1708
           </a>
 
           <a
-            href="https://wa.me/5491121889981"
+            href="https://wa.me/5491168311708" 
             target="_blank"
             rel="noopener noreferrer"
           >
