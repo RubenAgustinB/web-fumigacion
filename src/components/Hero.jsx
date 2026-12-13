@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="hero-content">
 
         <p className="hero-label">
-          CONTROL DE PLAGAS · RAFAEL CALZADA
+          CONTROL DE PLAGAS · CABA Y ZONA SUR 
         </p>
 
         <h1>
