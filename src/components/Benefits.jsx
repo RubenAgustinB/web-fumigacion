@@ -21,7 +21,7 @@ export default function Benefits() {
     {
       icon: MapPin,
       title: "Atención local",
-      description: "Rafael Calzada y alrededores."
+      description: "CABA y Buenos Aires zona sur."
     }
   ];
 
